@@ -1,1 +1,1 @@
-This is where items will show: [[Currency]]
+This is where items will show: [[Currenies]]
