@@ -1,1 +1,1 @@
-Basic Idle Game Points
+[[Basic Idle Game Points]]
