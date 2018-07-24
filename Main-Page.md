@@ -1,4 +1,4 @@
 This is the page where stuff will be
-**Currencies**
+**[[Currencies]]**
 **Items**
 **Upgrades**
