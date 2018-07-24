@@ -1,1 +1,1 @@
-Welcome to the blazecodechangers.github.io wiki!
+This is where items will show: [[Currency]]
